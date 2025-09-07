@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>resumen_profesor_clase_01.md</title>
+<meta http-equiv="Content-type" content="text/html;charset=UTF-8">
+
+<style>
+/* https://github.com/microsoft/vscode/blob/master/extensions/markdown-language-features/media/markdown.css */
+/*---------------------------------------------------------------------------------------------
+ *  Copyright (c) Microsoft Corporation. All rights reserved.
+ *  Licensed under the MIT License. See License.txt in the project root for license information.
+ *--------------------------------------------------------------------------------------------*/
+
+body {
+	font-family: var(--vscode-markdown-font-family, -apple-system, BlinkMacSystemFont, "Segoe WPC", "Segoe UI", "Ubuntu", "Droid Sans", sans-serif);
+	font-size: var(--vscode-markdown-font-size, 14px);
+	padding: 0 26px;
+	line-height: var(--vscode-markdown-line-height, 22px);
+	word-wrap: break-word;
+}
+
+#code-csp-warning {
+	position: fixed;
+	top: 0;
+	right: 0;
+	color: white;
+	margin: 16px;
+	text-align: center;
+	font-size: 12px;
+	font-family: sans-serif;
+	background-color:#444444;
+	cursor: pointer;
+	padding: 6px;
+	box-shadow: 1px 1px 1px rgba(0,0,0,.25);
+}
+
+#code-csp-warning:hover {
+	text-decoration: none;
+	background-color:#007acc;
+	box-shadow: 2px 2px 2px rgba(0,0,0,.25);
+}
+
+body.scrollBeyondLastLine {
+	margin-bottom: calc(100vh - 22px);
+}
+
+body.showEditorSelection .code-line {
+	position: relative;
+}
+
+body.showEditorSelection .code-active-line:before,
+body.showEditorSelection .code-line:hover:before {
+	content: "";
+	display: block;
+	position: absolute;
+	top: 0;
+	left: -12px;
+	height: 100%;
+}
+
+body.showEditorSelection li.code-active-line:before,
+body.showEditorSelection li.code-line:hover:before {
+	left: -30px;
+}
+
+.vscode-light.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(0, 0, 0, 0.15);
+}
+
+.vscode-light.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(0, 0, 0, 0.40);
+}
+
+.vscode-light.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+.vscode-dark.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(255, 255, 255, 0.4);
+}
+
+.vscode-dark.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(255, 255, 255, 0.60);
+}
+
+.vscode-dark.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+.vscode-high-contrast.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(255, 160, 0, 0.7);
+}
+
+.vscode-high-contrast.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(255, 160, 0, 1);
+}
+
+.vscode-high-contrast.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+img {
+	max-width: 100%;
+	max-height: 100%;
+}
+
+a {
+	text-decoration: none;
+}
+
+a:hover {
+	text-decoration: underline;
+}
+
+a:focus,
+input:focus,
+select:focus,
+textarea:focus {
+	outline: 1px solid -webkit-focus-ring-color;
+	outline-offset: -1px;
+}
+
+hr {
+	border: 0;
+	height: 2px;
+	border-bottom: 2px solid;
+}
+
+h1 {
+	padding-bottom: 0.3em;
+	line-height: 1.2;
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+}
+
+h1, h2, h3 {
+	font-weight: normal;
+}
+
+table {
+	border-collapse: collapse;
+}
+
+table > thead > tr > th {
+	text-align: left;
+	border-bottom: 1px solid;
+}
+
+table > thead > tr > th,
+table > thead > tr > td,
+table > tbody > tr > th,
+table > tbody > tr > td {
+	padding: 5px 10px;
+}
+
+table > tbody > tr + tr > td {
+	border-top: 1px solid;
+}
+
+blockquote {
+	margin: 0 7px 0 5px;
+	padding: 0 16px 0 10px;
+	border-left-width: 5px;
+	border-left-style: solid;
+}
+
+code {
+	font-family: Menlo, Monaco, Consolas, "Droid Sans Mono", "Courier New", monospace, "Droid Sans Fallback";
+	font-size: 1em;
+	line-height: 1.357em;
+}
+
+body.wordWrap pre {
+	white-space: pre-wrap;
+}
+
+pre:not(.hljs),
+pre.hljs code > div {
+	padding: 16px;
+	border-radius: 3px;
+	overflow: auto;
+}
+
+pre code {
+	color: var(--vscode-editor-foreground);
+	tab-size: 4;
+}
+
+/** Theming */
+
+.vscode-light pre {
+	background-color: rgba(220, 220, 220, 0.4);
+}
+
+.vscode-dark pre {
+	background-color: rgba(10, 10, 10, 0.4);
+}
+
+.vscode-high-contrast pre {
+	background-color: rgb(0, 0, 0);
+}
+
+.vscode-high-contrast h1 {
+	border-color: rgb(0, 0, 0);
+}
+
+.vscode-light table > thead > tr > th {
+	border-color: rgba(0, 0, 0, 0.69);
+}
+
+.vscode-dark table > thead > tr > th {
+	border-color: rgba(255, 255, 255, 0.69);
+}
+
+.vscode-light h1,
+.vscode-light hr,
+.vscode-light table > tbody > tr + tr > td {
+	border-color: rgba(0, 0, 0, 0.18);
+}
+
+.vscode-dark h1,
+.vscode-dark hr,
+.vscode-dark table > tbody > tr + tr > td {
+	border-color: rgba(255, 255, 255, 0.18);
+}
+
+</style>
+
+<style>
+/* Tomorrow Theme */
+/* http://jmblog.github.com/color-themes-for-google-code-highlightjs */
+/* Original theme - https://github.com/chriskempson/tomorrow-theme */
+
+/* Tomorrow Comment */
+.hljs-comment,
+.hljs-quote {
+	color: #8e908c;
+}
+
+/* Tomorrow Red */
+.hljs-variable,
+.hljs-template-variable,
+.hljs-tag,
+.hljs-name,
+.hljs-selector-id,
+.hljs-selector-class,
+.hljs-regexp,
+.hljs-deletion {
+	color: #c82829;
+}
+
+/* Tomorrow Orange */
+.hljs-number,
+.hljs-built_in,
+.hljs-builtin-name,
+.hljs-literal,
+.hljs-type,
+.hljs-params,
+.hljs-meta,
+.hljs-link {
+	color: #f5871f;
+}
+
+/* Tomorrow Yellow */
+.hljs-attribute {
+	color: #eab700;
+}
+
+/* Tomorrow Green */
+.hljs-string,
+.hljs-symbol,
+.hljs-bullet,
+.hljs-addition {
+	color: #718c00;
+}
+
+/* Tomorrow Blue */
+.hljs-title,
+.hljs-section {
+	color: #4271ae;
+}
+
+/* Tomorrow Purple */
+.hljs-keyword,
+.hljs-selector-tag {
+	color: #8959a8;
+}
+
+.hljs {
+	display: block;
+	overflow-x: auto;
+	color: #4d4d4c;
+	padding: 0.5em;
+}
+
+.hljs-emphasis {
+	font-style: italic;
+}
+
+.hljs-strong {
+	font-weight: bold;
+}
+</style>
+
+<style>
+/*
+ * Markdown PDF CSS
+ */
+
+ body {
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe WPC", "Segoe UI", "Ubuntu", "Droid Sans", sans-serif, "Meiryo";
+	padding: 0 12px;
+}
+
+pre {
+	background-color: #f8f8f8;
+	border: 1px solid #cccccc;
+	border-radius: 3px;
+	overflow-x: auto;
+	white-space: pre-wrap;
+	overflow-wrap: break-word;
+}
+
+pre:not(.hljs) {
+	padding: 23px;
+	line-height: 19px;
+}
+
+blockquote {
+	background: rgba(127, 127, 127, 0.1);
+	border-color: rgba(0, 122, 204, 0.5);
+}
+
+.emoji {
+	height: 1.4em;
+}
+
+code {
+	font-size: 14px;
+	line-height: 19px;
+}
+
+/* for inline code */
+:not(pre):not(.hljs) > code {
+	color: #C9AE75; /* Change the old color so it seems less like an error */
+	font-size: inherit;
+}
+
+/* Page Break : use <div class="page"/> to insert page break
+-------------------------------------------------------- */
+.page {
+	page-break-after: always;
+}
+
+</style>
+
+<script src="https://unpkg.com/mermaid/dist/mermaid.min.js"></script>
+</head>
+<body>
+  <script>
+    mermaid.initialize({
+      startOnLoad: true,
+      theme: document.body.classList.contains('vscode-dark') || document.body.classList.contains('vscode-high-contrast')
+          ? 'dark'
+          : 'default'
+    });
+  </script>
+<h1 id="apuntes-de-ciberseguridad-con-python">Apuntes de Ciberseguridad con Python</h1>
+<p><strong>Curso CY-302 Programación Avanzada</strong><br>
+<em>Material de estudio docente</em></p>
+<h2 id="tabla-de-contenidos">Tabla de Contenidos</h2>
+<ul>
+<li><a href="#introducci%C3%B3n-a-la-ciberseguridad">Introducción a la Ciberseguridad</a>
+<ul>
+<li><a href="#historia-breve">Historia breve</a></li>
+<li><a href="#triada-cid">Triada CID</a></li>
+<li><a href="#otros-principios">Otros principios</a></li>
+<li><a href="#actores-de-amenaza-y-motivaciones">Actores de amenaza y motivaciones</a></li>
+<li><a href="#marco-mental-de-riesgo">Marco mental de riesgo</a></li>
+</ul>
+</li>
+<li><a href="#principales-amenazas-y-vectores-de-ataque">Principales Amenazas y Vectores de Ataque</a>
+<ul>
+<li><a href="#malware">Malware</a></li>
+<li><a href="#phishing-e-ingenier%C3%ADa-social">Phishing e Ingeniería Social</a></li>
+<li><a href="#ddos">DDoS</a></li>
+<li><a href="#fuerza-bruta-y-relleno-de-credenciales">Fuerza Bruta y Relleno de Credenciales</a></li>
+<li><a href="#inyecciones">Inyecciones</a></li>
+<li><a href="#amenazas-internas">Amenazas Internas</a></li>
+</ul>
+</li>
+<li><a href="#problemas-de-seguridad-en-aplicaciones">Problemas de Seguridad en Aplicaciones</a>
+<ul>
+<li><a href="#inyecci%C3%B3n-de-c%C3%B3digo-en-python">Inyección de código en Python</a></li>
+<li><a href="#inyecci%C3%B3n-sql">Inyección SQL</a></li>
+<li><a href="#cross-site-scripting-xss">Cross-Site Scripting (XSS)</a></li>
+<li><a href="#cross-site-request-forgery-csrf">Cross-Site Request Forgery (CSRF)</a></li>
+<li><a href="#owasp-top-10-resumen">OWASP Top 10 (resumen)</a></li>
+</ul>
+</li>
+<li><a href="#devsecops-y-sdlc-seguro">DevSecOps y SDLC Seguro</a></li>
+<li><a href="#python-en-la-ciberdefensa">Python en la Ciberdefensa</a>
+<ul>
+<li><a href="#ventajas-l%C3%ADmites-y-comparativa">Ventajas, límites y comparativa</a></li>
+<li><a href="#casos-de-uso-t%C3%ADpicos">Casos de uso típicos</a></li>
+</ul>
+</li>
+<li><a href="#bibliotecas-y-herramientas-de-python-en-seguridad">Bibliotecas y Herramientas de Python en Seguridad</a>
+<ul>
+<li><a href="#scapy">Scapy</a></li>
+<li><a href="#pycryptopycryptodome">PyCrypto/PyCryptodome</a></li>
+<li><a href="#requests">Requests</a></li>
+<li><a href="#paramiko">Paramiko</a></li>
+<li><a href="#nmap-python-nmap">Nmap (python-nmap)</a></li>
+<li><a href="#beautifulsoup">BeautifulSoup</a></li>
+<li><a href="#regex-re">Regex (re)</a></li>
+<li><a href="#tabla-comparativa-r%C3%A1pida">Tabla comparativa rápida</a></li>
+</ul>
+</li>
+<li><a href="#buenas-pr%C3%A1cticas-de-programaci%C3%B3n-segura">Buenas Prácticas de Programación Segura</a>
+<ul>
+<li><a href="#pr%C3%A1cticas-sugeridas-para-el-curso">Prácticas sugeridas para el curso</a></li>
+</ul>
+</li>
+<li><a href="#conclusiones">Conclusiones</a></li>
+<li><a href="#ap%C3%A9ndices-%C3%BAtiles">Apéndices útiles</a></li>
+</ul>
+<hr>
+<h2 id="introducci%C3%B3n-a-la-ciberseguridad">Introducción a la Ciberseguridad</h2>
+<p>La ciberseguridad es el conjunto de prácticas, políticas, herramientas y metodologías que buscan proteger sistemas, redes y datos frente a accesos no autorizados, ataques, fallos y desastres. No es solo tecnología: también incluye procesos, personas y cultura organizacional.</p>
+<h3 id="historia-breve">Historia breve</h3>
+<ul>
+<li><strong>Década de 1970</strong>: primeros virus de laboratorio; el término &quot;ciberseguridad&quot; aún no existe.</li>
+<li><strong>1988</strong>: Gusano de Morris, uno de los primeros incidentes que afectó gran parte de Internet.</li>
+<li><strong>1990s</strong>: auge de malware masivo por disquetes y correo (ej.: ILOVEYOU).</li>
+<li><strong>2000s</strong>: crece el phishing, ransomware y DDoS; emergen normas como ISO/IEC 27001.</li>
+<li><strong>2010s</strong>: Stuxnet muestra uso de ciberataques a infraestructura industrial (ICS/SCADA).</li>
+<li><strong>2020s</strong>: prioridad global; campañas sofisticadas (supply chain, cloud), casos como SolarWinds.</li>
+</ul>
+<h3 id="triada-cid">Triada CID</h3>
+<ul>
+<li><strong>Confidencialidad</strong>: solo accede quien está autorizado (ej.: cifrado, control de acceso).</li>
+<li><strong>Integridad</strong>: los datos no se alteran indebidamente (ej.: firmas digitales, controles de integridad).</li>
+<li><strong>Disponibilidad</strong>: servicios accesibles cuando se requieren (ej.: redundancia, balanceo, anti-DDoS).</li>
+</ul>
+<h3 id="otros-principios">Otros principios</h3>
+<ul>
+<li><strong>Autenticidad</strong>: verificar identidad (MFA, certificados).</li>
+<li><strong>No repudio</strong>: no poder negar una acción (firmas, auditoría).</li>
+<li><strong>Trazabilidad</strong>: seguimiento de acciones (logs, SIEM).</li>
+</ul>
+<h3 id="actores-de-amenaza-y-motivaciones">Actores de amenaza y motivaciones</h3>
+<ul>
+<li><strong>Ciberdelincuencia organizada</strong>: lucro (fraude, ransomware).</li>
+<li><strong>Insiders</strong>: error o malicia (empleados/contratistas).</li>
+<li><strong>Hacktivistas</strong>: motivaciones políticas/sociales.</li>
+<li><strong>Estados nación</strong>: espionaje, sabotaje.</li>
+<li><strong>Script kiddies</strong>: aprendizaje/curiosidad, bajo impacto pero ruido constante.</li>
+</ul>
+<h3 id="marco-mental-de-riesgo">Marco mental de riesgo</h3>
+<p><strong>Activo</strong> (qué protegés) → <strong>Amenaza</strong> (quién/qué) → <strong>Vulnerabilidad</strong> (por dónde) → <strong>Riesgo</strong> (probabilidad × impacto) → <strong>Controles</strong> (preventivos, detectivos, correctivos).</p>
+<blockquote>
+<p><strong>Nota docente</strong>: usá ejemplos cercanos (p. ej., &quot;API de pagos&quot; como activo; &quot;phishing&quot; como amenaza; &quot;falta de MFA&quot; como vulnerabilidad).</p>
+</blockquote>
+<hr>
+<h2 id="principales-amenazas-y-vectores-de-ataque">Principales Amenazas y Vectores de Ataque</h2>
+<h3 id="malware">Malware</h3>
+<p>Virus, gusanos, troyanos, ransomware, spyware.<br>
+<strong>Ejemplo</strong>: WannaCry (2017) afectó hospitales y empresas a nivel mundial.</p>
+<h3 id="phishing-e-ingenier%C3%ADa-social">Phishing e Ingeniería Social</h3>
+<p>Suplantación para robar credenciales o engañar a usuarios (correo, SMS, llamadas).<br>
+<strong>Claves</strong>: urgencia, miedo, ofertas irreales.</p>
+<h3 id="ddos">DDoS</h3>
+<p>Saturación de recursos mediante botnets.<br>
+<strong>Ejemplo</strong>: ataque a Dyn (2016) afectó a Twitter, Netflix, entre otros.</p>
+<h3 id="fuerza-bruta-y-relleno-de-credenciales">Fuerza Bruta y Relleno de Credenciales</h3>
+<ul>
+<li><strong>Brute force</strong>: probar combinaciones hasta acertar.</li>
+<li><strong>Credential stuffing</strong>: reutilizar credenciales filtradas en otros sitios.</li>
+</ul>
+<h3 id="inyecciones">Inyecciones</h3>
+<p>Inserción de comandos en sistemas vulnerables (SQL, XSS, LDAP, comando, template injection, etc.).</p>
+<h3 id="amenazas-internas">Amenazas Internas</h3>
+<p>Abuso de privilegios, errores humanos, fuga de datos.</p>
+<hr>
+<h2 id="problemas-de-seguridad-en-aplicaciones">Problemas de Seguridad en Aplicaciones</h2>
+<p>La raíz común: entrada no confiable sin validación ni escapado. Bajo presión, es fácil &quot;concatenar strings&quot; o usar funciones dinámicas sin restricciones.</p>
+<h3 id="inyecci%C3%B3n-de-c%C3%B3digo-en-python">Inyección de código en Python</h3>
+<p>Ejecutar datos como si fueran instrucciones (p. ej., <code>eval</code>, <code>exec</code>, <code>pickle.loads</code>).</p>
+<pre class="hljs"><code><div><span class="hljs-comment"># Ejemplo inseguro</span>
+entrada = <span class="hljs-string">"__import__('os').system('rm -rf /')"</span>
+eval(entrada)  <span class="hljs-comment"># ¡MUY inseguro!</span>
+</div></code></pre>
+<p><strong>Impacto</strong>: ejecución de comandos SO, robo/modificación de datos, puertas traseras.</p>
+<p><strong>Protección</strong>:</p>
+<ul>
+<li>Evitar <code>eval()</code>/<code>exec()</code> con entradas externas.</li>
+<li>Reglas de sustitución: usar funciones específicas, no ejecución dinámica.</li>
+<li>Deserializar con json o formatos seguros; evitar pickle para datos no confiables.</li>
+<li>Lista blanca de operaciones permitidas, policy-based.</li>
+</ul>
+<blockquote>
+<p><strong>Nota docente</strong>: una línea mal diseñada puede comprometer el sistema completo.</p>
+</blockquote>
+<h3 id="inyecci%C3%B3n-sql">Inyección SQL</h3>
+<p>Ocurre al insertar entrada del usuario en consultas sin parametrizar.</p>
+<pre class="hljs"><code><div>usuario = <span class="hljs-string">"admin' OR '1'='1"</span>
+query = <span class="hljs-string">f"SELECT * FROM usuarios WHERE nombre='<span class="hljs-subst">{usuario}</span>'"</span>
+print(query)
+<span class="hljs-comment"># SELECT * FROM usuarios WHERE nombre='admin' OR '1'='1'</span>
+</div></code></pre>
+<p><strong>Impacto</strong>: exfiltración, borrado, modificación de datos; escalamiento de privilegios.</p>
+<p><strong>Protección</strong>:</p>
+<ul>
+<li>Consultas parametrizadas / Prepared Statements.</li>
+<li>ORM seguros (SQLAlchemy, Django ORM).</li>
+<li>Validación y whitelisting de entradas.</li>
+<li>Principio de mínimo privilegio en la cuenta de BD.</li>
+</ul>
+<blockquote>
+<p><strong>Nota docente</strong>: SQLi es histórica en OWASP Top 10. Mostrá cómo cambia la consulta con y sin parámetros.</p>
+</blockquote>
+<h3 id="cross-site-scripting-xss">Cross-Site Scripting (XSS)</h3>
+<p>Inyección de JS que se ejecuta en el navegador de la víctima.</p>
+<pre class="hljs"><code><div><span class="hljs-comment">&lt;!-- Campo vulnerable --&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">input</span> <span class="hljs-attr">name</span>=<span class="hljs-string">"usuario"</span>&gt;</span>
+<span class="hljs-comment">&lt;!-- atacante envía como valor: --&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">script</span>&gt;</span><span class="actionscript">alert(<span class="hljs-string">"Ataque XSS"</span>)</span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
+</div></code></pre>
+<p><strong>Impacto</strong>: robo de cookies/tokens, suplantación de identidad, defacement.</p>
+<p><strong>Protección</strong>:</p>
+<ul>
+<li>Escapar/sanitizar salida HTML/JS/URL.</li>
+<li>Plantillas seguras (Jinja2 con autoescape, Django).</li>
+<li>Content-Security-Policy (CSP), HttpOnly/Secure en cookies.</li>
+</ul>
+<blockquote>
+<p><strong>Nota docente</strong>: enfatizá que el navegador no &quot;sabe&quot; si el JS vino del usuario o del servidor.</p>
+</blockquote>
+<h3 id="cross-site-request-forgery-csrf">Cross-Site Request Forgery (CSRF)</h3>
+<p>Engaña a un usuario autenticado para ejecutar acciones sin querer.</p>
+<pre class="hljs"><code><div><span class="hljs-comment">&lt;!-- Usuario logueado en el banco --&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">img</span> <span class="hljs-attr">src</span>=<span class="hljs-string">"https://banco.com/transferir?monto=1000&amp;destino=atacante"</span>&gt;</span>
+</div></code></pre>
+<p><strong>Impacto</strong>: transferencias/cambios de configuración no autorizados.</p>
+<p><strong>Protección</strong>:</p>
+<ul>
+<li>Tokens CSRF únicos y validados.</li>
+<li>Revisar cabeceras Origin/Referer.</li>
+<li>Operaciones críticas por POST + MFA.</li>
+</ul>
+<h3 id="owasp-top-10-resumen">OWASP Top 10 (resumen)</h3>
+<ul>
+<li><strong>A01</strong>: Broken Access Control</li>
+<li><strong>A02</strong>: Cryptographic Failures</li>
+<li><strong>A03</strong>: Injection (SQL, LDAP, OS, template)</li>
+<li><strong>A04</strong>: Insecure Design</li>
+<li><strong>A05</strong>: Security Misconfiguration</li>
+<li><strong>A06</strong>: Vulnerable/Outdated Components</li>
+<li><strong>A07</strong>: Identification and Authentication Failures</li>
+<li><strong>A08</strong>: Software and Data Integrity Failures</li>
+<li><strong>A09</strong>: Security Logging and Monitoring Failures</li>
+<li><strong>A10</strong>: Server-Side Request Forgery (SSRF)</li>
+</ul>
+<hr>
+<h2 id="devsecops-y-sdlc-seguro">DevSecOps y SDLC Seguro</h2>
+<ul>
+<li><strong>Shift-left</strong>: seguridad desde requisitos y diseño.</li>
+<li><strong>Integración continua de seguridad</strong>: SAST/DAST/IAST, análisis de dependencias (SCA), secret scanning.</li>
+<li><strong>Infra as Code</strong>: políticas y guardrails (OPA, Sentinel).</li>
+<li><strong>Cultura</strong>: security champions, blameless postmortems.</li>
+</ul>
+<hr>
+<h2 id="python-en-la-ciberdefensa">Python en la Ciberdefensa</h2>
+<h3 id="ventajas-l%C3%ADmites-y-comparativa">Ventajas, límites y comparativa</h3>
+<p><strong>Ventajas</strong>: sintaxis simple, ecosistema enorme, multiplataforma, automatización.</p>
+<p><strong>Límites</strong>: rendimiento vs. C/C++/Rust en hot paths (pero ideal para glue code y tooling).</p>
+<table>
+<thead>
+<tr>
+<th>Lenguaje</th>
+<th>Ventajas</th>
+<th>Limitaciones</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Python</td>
+<td>Ecosistema, velocidad de desarrollo</td>
+<td>Rendimiento bruto</td>
+</tr>
+<tr>
+<td>C/C++</td>
+<td>Bajo nivel, drivers</td>
+<td>Complejidad/seguridad de memoria</td>
+</tr>
+<tr>
+<td>Go</td>
+<td>Concurrencia simple, binarios estáticos</td>
+<td>Ecosistema seguridad más joven</td>
+</tr>
+<tr>
+<td>Java</td>
+<td>Robusto, empresarial</td>
+<td>Verbosidad</td>
+</tr>
+</tbody>
+</table>
+<h3 id="casos-de-uso-t%C3%ADpicos">Casos de uso típicos</h3>
+<ul>
+<li><strong>Pentesting</strong>: probes, fuzzers, wrappers de herramientas.</li>
+<li><strong>Forense</strong>: parsing de logs, extracción de artefactos.</li>
+<li><strong>Red/DFIR</strong>: recolección, normalización y triage automatizado.</li>
+<li><strong>Blue Team</strong>: detecciones, enrichment de eventos, responders.</li>
+</ul>
+<hr>
+<h2 id="bibliotecas-y-herramientas-de-python-en-seguridad">Bibliotecas y Herramientas de Python en Seguridad</h2>
+<blockquote>
+<p><strong>Nota para el profesor</strong>: Cada biblioteca tiene ejemplos prácticos en la carpeta <code>clase-01/ejemplos/</code>. Estos ejemplos están documentados con entrada esperada, salida esperada y casos de uso específicos.</p>
+</blockquote>
+<h3 id="scapy">Scapy</h3>
+<p><strong>¿Qué es?</strong> Scapy es una biblioteca de Python para manipular paquetes de red a bajo nivel. Permite crear, enviar, capturar y analizar paquetes de red.</p>
+<p><strong>¿Por qué es importante en ciberseguridad?</strong></p>
+<ul>
+<li><strong>Pentesting</strong>: Crear paquetes personalizados para probar vulnerabilidades</li>
+<li><strong>Análisis de tráfico</strong>: Capturar y analizar comunicaciones sospechosas</li>
+<li><strong>Pruebas de firewall</strong>: Verificar si las reglas funcionan correctamente</li>
+<li><strong>Simulación de ataques</strong>: Crear ataques de red controlados en laboratorio</li>
+</ul>
+<p><strong>Casos de uso específicos</strong>:</p>
+<ul>
+<li>Escaneo de puertos personalizado</li>
+<li>Análisis de protocolos de red</li>
+<li>Detección de intrusiones</li>
+<li>Pruebas de resistencia de red</li>
+</ul>
+<p><strong>Ejemplo básico</strong>:</p>
+<pre class="hljs"><code><div><span class="hljs-keyword">from</span> scapy.all <span class="hljs-keyword">import</span> *
+pkt = IP(dst=<span class="hljs-string">"8.8.8.8"</span>)/ICMP()
+resp = sr1(pkt, timeout=<span class="hljs-number">2</span>)
+<span class="hljs-keyword">if</span> resp: resp.show()
+</div></code></pre>
+<blockquote>
+<p><strong>Ver ejemplo completo</strong>: <code>clase-01/ejemplos/scapy_network_scanning.py</code></p>
+</blockquote>
+<h3 id="pycryptopycryptodome">PyCrypto/PyCryptodome</h3>
+<p><strong>¿Qué es?</strong> PyCryptodome es una biblioteca de criptografía para Python que implementa algoritmos criptográficos modernos y seguros.</p>
+<p><strong>¿Por qué es importante en ciberseguridad?</strong></p>
+<ul>
+<li><strong>Cifrado de datos</strong>: Proteger información sensible</li>
+<li><strong>Firmas digitales</strong>: Verificar autenticidad e integridad</li>
+<li><strong>Hashing seguro</strong>: Almacenar contraseñas de forma segura</li>
+<li><strong>Análisis criptográfico</strong>: Estudiar vulnerabilidades en algoritmos</li>
+</ul>
+<p><strong>Casos de uso específicos</strong>:</p>
+<ul>
+<li>Cifrado de archivos sensibles</li>
+<li>Implementación de protocolos seguros</li>
+<li>Análisis de malware cifrado</li>
+<li>Pruebas de resistencia criptográfica</li>
+</ul>
+<p><strong>Ejemplo básico</strong>:</p>
+<pre class="hljs"><code><div><span class="hljs-keyword">from</span> Crypto.Cipher <span class="hljs-keyword">import</span> AES
+<span class="hljs-keyword">from</span> Crypto.Random <span class="hljs-keyword">import</span> get_random_bytes
+key = get_random_bytes(<span class="hljs-number">16</span>)
+cipher = AES.new(key, AES.MODE_EAX)
+ct, tag = cipher.encrypt_and_digest(<span class="hljs-string">b"mensaje secreto"</span>)
+</div></code></pre>
+<blockquote>
+<p><strong>Ver ejemplo completo</strong>: <code>clase-01/ejemplos/crypto_file_encryption.py</code></p>
+</blockquote>
+<h3 id="requests">Requests</h3>
+<p><strong>¿Qué es?</strong> Requests es la biblioteca estándar de facto para hacer peticiones HTTP en Python de forma simple y elegante.</p>
+<p><strong>¿Por qué es importante en ciberseguridad?</strong></p>
+<ul>
+<li><strong>Testing de APIs</strong>: Probar endpoints por vulnerabilidades</li>
+<li><strong>Web scraping</strong>: Extraer información de sitios web</li>
+<li><strong>Automatización</strong>: Simular interacciones de usuario</li>
+<li><strong>Fuzzing</strong>: Probar entradas maliciosas en aplicaciones web</li>
+</ul>
+<p><strong>Casos de uso específicos</strong>:</p>
+<ul>
+<li>Pruebas de inyección SQL en APIs</li>
+<li>Análisis de respuestas HTTP</li>
+<li>Automatización de login y navegación</li>
+<li>Monitoreo de servicios web</li>
+</ul>
+<p><strong>Ejemplo básico</strong>:</p>
+<pre class="hljs"><code><div><span class="hljs-keyword">import</span> requests
+r = requests.get(<span class="hljs-string">"https://httpbin.org/get"</span>)
+print(r.json())
+</div></code></pre>
+<blockquote>
+<p><strong>Ver ejemplo completo</strong>: <code>clase-01/ejemplos/web_security_testing.py</code></p>
+</blockquote>
+<h3 id="paramiko">Paramiko</h3>
+<p><strong>¿Qué es?</strong> Paramiko es una implementación de SSH2 para Python que permite conexiones seguras a servidores remotos.</p>
+<p><strong>¿Por qué es importante en ciberseguridad?</strong></p>
+<ul>
+<li><strong>Automatización remota</strong>: Ejecutar comandos en servidores</li>
+<li><strong>Túneles SSH</strong>: Crear conexiones seguras</li>
+<li><strong>Gestión de infraestructura</strong>: Automatizar tareas de administración</li>
+<li><strong>Análisis forense</strong>: Recopilar evidencia de sistemas remotos</li>
+</ul>
+<p><strong>Casos de uso específicos</strong>:</p>
+<ul>
+<li>Scripts de monitoreo remoto</li>
+<li>Recopilación de logs distribuidos</li>
+<li>Ejecución de comandos de diagnóstico</li>
+<li>Creación de túneles seguros</li>
+</ul>
+<p><strong>Ejemplo básico</strong>:</p>
+<pre class="hljs"><code><div><span class="hljs-keyword">import</span> paramiko
+ssh = paramiko.SSHClient()
+ssh.set_missing_host_key_policy(paramiko.AutoAddPolicy())
+ssh.connect(<span class="hljs-string">"127.0.0.1"</span>, username=<span class="hljs-string">"user"</span>, password=<span class="hljs-string">"pass"</span>)
+</div></code></pre>
+<blockquote>
+<p><strong>Ver ejemplo completo</strong>: <code>clase-01/ejemplos/ssh_automation.py</code></p>
+</blockquote>
+<h3 id="nmap-python-nmap">Nmap (python-nmap)</h3>
+<p><strong>¿Qué es?</strong> python-nmap es un wrapper de Python para la herramienta Nmap, permitiendo control programático de escaneos de red.</p>
+<p><strong>¿Por qué es importante en ciberseguridad?</strong></p>
+<ul>
+<li><strong>Descubrimiento de red</strong>: Encontrar hosts y servicios activos</li>
+<li><strong>Análisis de vulnerabilidades</strong>: Identificar servicios desactualizados</li>
+<li><strong>Mapeo de red</strong>: Crear inventarios de infraestructura</li>
+<li><strong>Monitoreo continuo</strong>: Detectar cambios en la red</li>
+</ul>
+<p><strong>Casos de uso específicos</strong>:</p>
+<ul>
+<li>Inventarios automatizados de red</li>
+<li>Detección de servicios no autorizados</li>
+<li>Análisis de exposición de puertos</li>
+<li>Reportes de seguridad de red</li>
+</ul>
+<p><strong>Ejemplo básico</strong>:</p>
+<pre class="hljs"><code><div><span class="hljs-keyword">import</span> nmap
+nm = nmap.PortScanner()
+nm.scan(<span class="hljs-string">'192.168.1.0/24'</span>, arguments=<span class="hljs-string">'-p 22,80'</span>)
+print(nm.all_hosts())
+</div></code></pre>
+<blockquote>
+<p><strong>Ver ejemplo completo</strong>: <code>clase-01/ejemplos/nmap_network_discovery.py</code></p>
+</blockquote>
+<h3 id="beautifulsoup">BeautifulSoup</h3>
+<p><strong>¿Qué es?</strong> BeautifulSoup es una biblioteca para extraer datos de archivos HTML y XML de forma sencilla.</p>
+<p><strong>¿Por qué es importante en ciberseguridad?</strong></p>
+<ul>
+<li><strong>Análisis de sitios web</strong>: Extraer información de páginas</li>
+<li><strong>Detección de vulnerabilidades</strong>: Analizar formularios y enlaces</li>
+<li><strong>Web scraping</strong>: Recopilar datos de fuentes públicas</li>
+<li><strong>Análisis de malware</strong>: Examinar contenido web malicioso</li>
+</ul>
+<p><strong>Casos de uso específicos</strong>:</p>
+<ul>
+<li>Análisis de formularios web vulnerables</li>
+<li>Extracción de enlaces sospechosos</li>
+<li>Análisis de contenido de phishing</li>
+<li>Recopilación de inteligencia de fuentes abiertas</li>
+</ul>
+<p><strong>Ejemplo básico</strong>:</p>
+<pre class="hljs"><code><div><span class="hljs-keyword">from</span> bs4 <span class="hljs-keyword">import</span> BeautifulSoup
+<span class="hljs-keyword">import</span> requests
+html = requests.get(<span class="hljs-string">"https://example.com"</span>).content
+soup = BeautifulSoup(html, <span class="hljs-string">'html.parser'</span>)
+print(soup.title.text)
+</div></code></pre>
+<blockquote>
+<p><strong>Ver ejemplo completo</strong>: <code>clase-01/ejemplos/web_analysis.py</code></p>
+</blockquote>
+<h3 id="regex-re">Regex (re)</h3>
+<p><strong>¿Qué es?</strong> El módulo <code>re</code> de Python proporciona operaciones de expresiones regulares para coincidencia de patrones en texto.</p>
+<p><strong>¿Por qué es importante en ciberseguridad?</strong></p>
+<ul>
+<li><strong>Análisis de logs</strong>: Buscar patrones en archivos de registro</li>
+<li><strong>Validación de entrada</strong>: Verificar formatos de datos</li>
+<li><strong>Detección de patrones</strong>: Identificar comportamientos sospechosos</li>
+<li><strong>Sanitización</strong>: Limpiar datos de entrada</li>
+</ul>
+<p><strong>Casos de uso específicos</strong>:</p>
+<ul>
+<li>Búsqueda de IPs, emails, tokens en logs</li>
+<li>Validación de formatos de datos</li>
+<li>Detección de patrones de ataque</li>
+<li>Limpieza de datos de entrada</li>
+</ul>
+<p><strong>Ejemplo básico</strong>:</p>
+<pre class="hljs"><code><div><span class="hljs-keyword">import</span> re
+patron = re.compile(<span class="hljs-string">r'^(?:\d{1,3}\.){3}\d{1,3}$'</span>)
+print(bool(patron.match(<span class="hljs-string">"192.168.1.1"</span>)))
+</div></code></pre>
+<blockquote>
+<p><strong>Ver ejemplo completo</strong>: <code>clase-01/ejemplos/log_analysis.py</code></p>
+</blockquote>
+<h3 id="tabla-comparativa-r%C3%A1pida">Tabla comparativa rápida</h3>
+<table>
+<thead>
+<tr>
+<th>Librería</th>
+<th>Capa</th>
+<th>Para qué la usarías</th>
+<th>Nota</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Scapy</td>
+<td>Red</td>
+<td>Crafting/escaneo de paquetes</td>
+<td>Muy potente en laboratorio</td>
+</tr>
+<tr>
+<td>PyCryptodome</td>
+<td>Cripto</td>
+<td>Cifrado/firmas/hashes</td>
+<td>Preferible a PyCrypto</td>
+</tr>
+<tr>
+<td>Requests</td>
+<td>Web</td>
+<td>HTTP/API testing</td>
+<td>Sencilla y estable</td>
+</tr>
+<tr>
+<td>Paramiko</td>
+<td>Infra</td>
+<td>SSH automatizado</td>
+<td>Soporta llaves</td>
+</tr>
+<tr>
+<td>python-nmap</td>
+<td>Red</td>
+<td>Descubrimiento puertos/hosts</td>
+<td>Requiere Nmap instalado</td>
+</tr>
+<tr>
+<td>BeautifulSoup</td>
+<td>Web</td>
+<td>Parsing HTML/XML</td>
+<td>Ideal con Requests</td>
+</tr>
+<tr>
+<td>re</td>
+<td>Texto</td>
+<td>Validación/detección patrones</td>
+<td>Útil en pipelines de logs</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="buenas-pr%C3%A1cticas-de-programaci%C3%B3n-segura">Buenas Prácticas de Programación Segura</h2>
+<ul>
+<li>Validar entradas (tipos, rangos, listas blancas).</li>
+<li>Escapar adecuadamente (HTML/JS/SQL/paths).</li>
+<li>Cifrado moderno: Argon2/bcrypt para contraseñas; AES-GCM/EAX para datos.</li>
+<li>Gestión de secretos: variables de entorno, secret managers, nunca en repos.</li>
+<li>Mínimo privilegio: cuentas de BD y servicios con permisos justos.</li>
+<li>Logs y monitoreo: trazabilidad, detección temprana; cuidado con PII.</li>
+<li>Dependencias: SCA, pinning, SBOM, actualizar con disciplina.</li>
+<li>Hardening: cabeceras HTTP (CSP, HSTS), cookies HttpOnly/Secure, desactivar listados, etc.</li>
+<li>Revisiones: code reviews con checklist de seguridad, threat modeling ligero por historia.</li>
+</ul>
+<p><strong>Checklist rápido antes de liberar</strong>: inputs validados, secrets fuera del repo, SQL parametrizado, CSP activa, dependencias auditadas, logs con IDs de correlación.</p>
+<h3 id="pr%C3%A1cticas-sugeridas-para-el-curso">Prácticas sugeridas para el curso</h3>
+<ul>
+<li>Scapy + ICMP: enviar/recibir paquetes y analizar campos.</li>
+<li>Cifrado de archivos con PyCryptodome: AES-GCM + manejo de keys.</li>
+<li>Escaneo de red con Nmap: generar reporte en JSON/CSV desde Python.</li>
+<li>Requests + BeautifulSoup: extraer formularios y validar inputs.</li>
+<li>Mini-lab XSS: plantilla insegura → aplicar sanitización y CSP.</li>
+<li>SQL parametrizado: contrastar consulta vulnerable vs. preparada (SQLite o PostgreSQL).</li>
+<li>Paramiko: script para ejecutar diagnóstico remoto de forma segura.</li>
+</ul>
+<hr>
+<h2 id="conclusiones">Conclusiones</h2>
+<ul>
+<li>Ciberseguridad = tecnología + procesos + personas.</li>
+<li>Python es un acelerador para defensa/ofensiva ética y automatización.</li>
+<li>El enfoque DevSecOps permite &quot;seguridad por diseño&quot; y &quot;por defecto&quot;.</li>
+</ul>
+<hr>
+<h2 id="ap%C3%A9ndices-%C3%BAtiles">Apéndices útiles</h2>
+<h3 id="glosario-t%C3%A9cnico-completo">Glosario Técnico Completo</h3>
+<h4 id="conceptos-fundamentales">Conceptos Fundamentales</h4>
+<ul>
+<li><strong>CID (Triada)</strong>: Confidencialidad, Integridad, Disponibilidad - los tres pilares de la seguridad de la información</li>
+<li><strong>CIA</strong>: Confidencialidad, Integridad, Autenticidad - variación de la triada CID</li>
+<li><strong>MFA</strong>: Autenticación Multifactor - uso de múltiples métodos para verificar identidad</li>
+<li><strong>2FA</strong>: Autenticación de Dos Factores - subconjunto de MFA con exactamente dos factores</li>
+</ul>
+<h4 id="vulnerabilidades-web">Vulnerabilidades Web</h4>
+<ul>
+<li><strong>XSS (Cross-Site Scripting)</strong>: Inyección de código JavaScript malicioso en páginas web</li>
+<li><strong>CSRF (Cross-Site Request Forgery)</strong>: Ataque que fuerza a usuarios autenticados a ejecutar acciones no deseadas</li>
+<li><strong>SQLi (SQL Injection)</strong>: Inyección de código SQL malicioso en consultas de base de datos</li>
+<li><strong>LDAP Injection</strong>: Inyección de código LDAP malicioso en consultas de directorio</li>
+<li><strong>Command Injection</strong>: Inyección de comandos del sistema operativo</li>
+<li><strong>Template Injection</strong>: Inyección de código en motores de plantillas (Jinja2, Twig, etc.)</li>
+</ul>
+<h4 id="an%C3%A1lisis-de-seguridad">Análisis de Seguridad</h4>
+<ul>
+<li><strong>SAST (Static Application Security Testing)</strong>: Análisis estático de código fuente para encontrar vulnerabilidades</li>
+<li><strong>DAST (Dynamic Application Security Testing)</strong>: Análisis dinámico de aplicaciones en ejecución</li>
+<li><strong>IAST (Interactive Application Security Testing)</strong>: Análisis híbrido que combina SAST y DAST</li>
+<li><strong>SCA (Software Composition Analysis)</strong>: Análisis de dependencias y componentes de software</li>
+<li><strong>SBOM (Software Bill of Materials)</strong>: Lista de componentes y dependencias de un software</li>
+</ul>
+<h4 id="organizaciones-y-est%C3%A1ndares">Organizaciones y Estándares</h4>
+<ul>
+<li><strong>OWASP (Open Web Application Security Project)</strong>: Organización que publica el Top 10 de vulnerabilidades web</li>
+<li><strong>NIST</strong>: Instituto Nacional de Estándares y Tecnología de EE.UU.</li>
+<li><strong>ISO/IEC 27001</strong>: Estándar internacional para sistemas de gestión de seguridad de la información</li>
+<li><strong>CVE (Common Vulnerabilities and Exposures)</strong>: Sistema de identificación de vulnerabilidades</li>
+<li><strong>CVSS (Common Vulnerability Scoring System)</strong>: Sistema de puntuación de severidad de vulnerabilidades</li>
+</ul>
+<h4 id="t%C3%A9cnicas-de-ataque">Técnicas de Ataque</h4>
+<ul>
+<li><strong>DDoS (Distributed Denial of Service)</strong>: Ataque distribuido que satura recursos de un servicio</li>
+<li><strong>Botnet</strong>: Red de computadoras comprometidas controladas remotamente</li>
+<li><strong>Phishing</strong>: Técnica de ingeniería social para robar credenciales</li>
+<li><strong>Spear Phishing</strong>: Phishing dirigido a individuos específicos</li>
+<li><strong>Whaling</strong>: Phishing dirigido a ejecutivos de alto nivel</li>
+<li><strong>Ransomware</strong>: Malware que cifra datos y exige rescate</li>
+<li><strong>APT (Advanced Persistent Threat)</strong>: Ataques sofisticados y prolongados por actores avanzados</li>
+</ul>
+<h4 id="herramientas-y-tecnolog%C3%ADas">Herramientas y Tecnologías</h4>
+<ul>
+<li><strong>SIEM (Security Information and Event Management)</strong>: Sistema de gestión de eventos de seguridad</li>
+<li><strong>SOC (Security Operations Center)</strong>: Centro de operaciones de seguridad</li>
+<li><strong>IDS/IPS</strong>: Sistema de detección/prevención de intrusiones</li>
+<li><strong>WAF (Web Application Firewall)</strong>: Firewall específico para aplicaciones web</li>
+<li><strong>VPN (Virtual Private Network)</strong>: Red privada virtual para conexiones seguras</li>
+<li><strong>PKI (Public Key Infrastructure)</strong>: Infraestructura de claves públicas para criptografía</li>
+</ul>
+<h4 id="criptograf%C3%ADa">Criptografía</h4>
+<ul>
+<li><strong>AES (Advanced Encryption Standard)</strong>: Estándar de cifrado simétrico</li>
+<li><strong>RSA</strong>: Algoritmo de cifrado asimétrico</li>
+<li><strong>SHA</strong>: Familia de funciones hash criptográficas</li>
+<li><strong>HMAC</strong>: Código de autenticación de mensajes basado en hash</li>
+<li><strong>TLS/SSL</strong>: Protocolos de seguridad para comunicaciones en red</li>
+<li><strong>PKCS</strong>: Estándares de criptografía de clave pública</li>
+</ul>
+<h4 id="desarrollo-seguro">Desarrollo Seguro</h4>
+<ul>
+<li><strong>DevSecOps</strong>: Integración de seguridad en el proceso de desarrollo y operaciones</li>
+<li><strong>SDLC (Software Development Life Cycle)</strong>: Ciclo de vida del desarrollo de software</li>
+<li><strong>Shift-Left</strong>: Enfoque de integrar seguridad desde las primeras fases del desarrollo</li>
+<li><strong>Threat Modeling</strong>: Proceso de identificar y mitigar amenazas de seguridad</li>
+<li><strong>Security Champion</strong>: Desarrollador que actúa como embajador de seguridad en su equipo</li>
+</ul>
+<h4 id="compliance-y-auditor%C3%ADa">Compliance y Auditoría</h4>
+<ul>
+<li><strong>GDPR</strong>: Reglamento General de Protección de Datos de la UE</li>
+<li><strong>PCI DSS</strong>: Estándar de seguridad para la industria de tarjetas de pago</li>
+<li><strong>SOX</strong>: Ley Sarbanes-Oxley para transparencia financiera</li>
+<li><strong>HIPAA</strong>: Ley de responsabilidad y portabilidad del seguro médico de EE.UU.</li>
+<li><strong>Audit Trail</strong>: Rastro de auditoría de actividades del sistema</li>
+</ul>
+<h3 id="notas-pedag%C3%B3gicas-para-el-profesor">Notas Pedagógicas para el Profesor</h3>
+<h4 id="consejos-para-ense%C3%B1ar-ciberseguridad">Consejos para Enseñar Ciberseguridad</h4>
+<ol>
+<li>
+<p><strong>Usa analogías del mundo real</strong>:</p>
+<ul>
+<li>XSS = &quot;colarle un post-it malicioso al navegador&quot;</li>
+<li>SQLi = &quot;terminar la frase del DB con otra intención&quot;</li>
+<li>Firewall = &quot;portero de un edificio que revisa credenciales&quot;</li>
+</ul>
+</li>
+<li>
+<p><strong>Demuestra con ejemplos &quot;antes/después&quot;</strong>:</p>
+<ul>
+<li>Código vulnerable vs. código seguro</li>
+<li>Mostrar el impacto real de las vulnerabilidades</li>
+</ul>
+</li>
+<li>
+<p><strong>Incluye métricas de impacto</strong>:</p>
+<ul>
+<li>Tiempo de inactividad por ataques</li>
+<li>Costos de remediación</li>
+<li>Casos reales de empresas afectadas</li>
+</ul>
+</li>
+<li>
+<p><strong>Enfoque práctico</strong>:</p>
+<ul>
+<li>Laboratorios hands-on</li>
+<li>Herramientas reales de la industria</li>
+<li>Casos de estudio actuales</li>
+</ul>
+</li>
+</ol>
+<h4 id="estructura-recomendada-para-las-clases">Estructura Recomendada para las Clases</h4>
+<ol>
+<li><strong>Teoría (30%)</strong>: Conceptos fundamentales y marco teórico</li>
+<li><strong>Demostración (20%)</strong>: Mostrar vulnerabilidades en acción</li>
+<li><strong>Práctica (40%)</strong>: Laboratorios y ejercicios</li>
+<li><strong>Discusión (10%)</strong>: Casos reales y mejores prácticas</li>
+</ol>
+<h4 id="recursos-adicionales">Recursos Adicionales</h4>
+<ul>
+<li><strong>OWASP WebGoat</strong>: Aplicación vulnerable para prácticas</li>
+<li><strong>DVWA (Damn Vulnerable Web Application)</strong>: Aplicación web vulnerable</li>
+<li><strong>Metasploitable</strong>: Sistema Linux vulnerable para pruebas</li>
+<li><strong>HackTheBox</strong>: Plataforma de hacking ético</li>
+<li><strong>TryHackMe</strong>: Plataforma de aprendizaje de ciberseguridad</li>
+</ul>
+
+</body>
+</html>
