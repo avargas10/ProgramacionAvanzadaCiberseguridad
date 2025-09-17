@@ -1,0 +1,30 @@
+# Dependencias para ejemplos de Ciberseguridad con Python
+# Curso CY-302 Programación Avanzada
+
+# Análisis de red y paquetes
+scapy>=2.5.0
+
+# Criptografía
+pycryptodome>=3.19.0
+
+# Peticiones HTTP
+requests>=2.31.0
+
+# Conexiones SSH
+paramiko>=3.4.0
+
+# Escaneo de red
+python-nmap>=0.7.1
+
+# Parsing HTML/XML
+beautifulsoup4>=4.12.0
+
+# Análisis de logs y patrones
+regex>=2023.10.3
+
+# Base de datos (para ejemplos de SQL injection)
+sqlite3  # Incluido en Python estándar
+
+# Utilidades adicionales
+colorama>=0.4.6  # Para colores en terminal
+tabulate>=0.9.0  # Para tablas formateadas
